@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T09:33:49.970Z",
+  "generatedAt": "2026-11-30T22:59:23.336Z",
   "cards": [
     {
       "date": "2026-11-30",
@@ -234,6 +234,12 @@
     {
       "date": "2026-12-01",
       "title": "Dec 1: TMP Products Pick-Up @ Rockwell",
+      "kind": "logistics",
+      "person": "Lins"
+    },
+    {
+      "date": "2026-12-01",
+      "title": "Dec 1: CTG Thaw Checklist",
       "kind": "logistics",
       "person": "Lins"
     },
