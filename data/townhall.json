@@ -1,16 +1,11 @@
 {
-  "generatedAt": "2026-11-30T22:59:23.336Z",
+  "generatedAt": "2026-12-01T11:32:49.751Z",
   "cards": [
     {
       "date": "2026-11-30",
       "title": "Nov 30: PT Day Rate Proposal Internal Huddle @ 4PM",
       "kind": "meeting",
       "time": "16:00"
-    },
-    {
-      "date": "2026-12-01",
-      "title": "Dec 1: Quaker Proj Muchies Feasib [TENTATIVE]",
-      "kind": "meeting"
     },
     {
       "date": "2026-12-03",
@@ -20,7 +15,7 @@
     },
     {
       "date": "2026-12-03",
-      "title": "Dec 3: Quaker Proj Muchies PPM [TENTATIVE]",
+      "title": "TBC: Quaker Proj Muchies PPM [TENTATIVE]",
       "kind": "meeting"
     },
     {
@@ -58,15 +53,8 @@
     },
     {
       "date": "2026-12-14",
-      "title": "Dec 14: PK Website Revamp Videoshoot [TENTATIVE]",
-      "kind": "shoot",
-      "tentative": true
-    },
-    {
-      "date": "2026-12-29",
-      "title": "Dec 29: PK Website Revamp Photoshoot [TENTATIVE]",
-      "kind": "shoot",
-      "tentative": true
+      "title": "Dec 14: PK Website Revamp Videoshoot",
+      "kind": "shoot"
     },
     {
       "date": "2026-12-16",
@@ -87,7 +75,7 @@
       "tentative": true
     },
     {
-      "date": "2027-01-05",
+      "date": "2026-12-29",
       "title": "Jan 5: PK Website Revamp Photoshoot",
       "kind": "shoot"
     },
@@ -240,6 +228,12 @@
     {
       "date": "2026-12-01",
       "title": "Dec 1: CTG Thaw Checklist",
+      "kind": "logistics",
+      "person": "Lins"
+    },
+    {
+      "date": "2026-12-03",
+      "title": "Dec 3: Plantsa in 911",
       "kind": "logistics",
       "person": "Lins"
     },
