@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-01T11:32:49.751Z",
+  "generatedAt": "2026-12-02T09:43:41.122Z",
   "cards": [
     {
       "date": "2026-11-30",
@@ -36,18 +36,6 @@
     {
       "date": "2026-12-07",
       "title": "Dec 7: Quaker Proj Munchies On-Location Shoot [TENTATIVE]",
-      "kind": "shoot",
-      "tentative": true
-    },
-    {
-      "date": "2026-12-11",
-      "title": "Dec 10-11: KLS Photo/Video Shoot [TENTATIVE]",
-      "kind": "shoot",
-      "tentative": true
-    },
-    {
-      "date": "2026-12-10",
-      "title": "Dec 10-11: KLS Photo/Video Shoot [TENTATIVE]",
       "kind": "shoot",
       "tentative": true
     },
@@ -258,6 +246,12 @@
     {
       "date": "2026-12-04",
       "title": "Dec 4: Aguila Payments Pickup",
+      "kind": "logistics",
+      "person": "Gilbert"
+    },
+    {
+      "date": "2026-12-04",
+      "title": "Dec 4: Aguila Clients Gift Delivery",
       "kind": "logistics",
       "person": "Gilbert"
     },
