@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03T12:08:15.690Z",
+  "generatedAt": "2026-12-04T08:05:18.173Z",
   "cards": [
     {
       "date": "2026-11-30",
@@ -64,7 +64,7 @@
       "tentative": true
     },
     {
-      "date": "2026-12-29",
+      "date": "2027-01-05",
       "title": "Jan 5: PK Website Revamp Photoshoot",
       "kind": "shoot"
     },
@@ -101,37 +101,47 @@
     },
     {
       "date": "2026-12-23",
-      "title": "Dec 23-25: Company Break",
+      "title": "Dec 23-Jan 4: Company Break",
       "kind": "holiday"
     },
     {
       "date": "2026-12-24",
-      "title": "Dec 23-25: Company Break",
+      "title": "Dec 23-Jan 4: Company Break",
       "kind": "holiday"
     },
     {
       "date": "2026-12-25",
-      "title": "Dec 23-25: Company Break",
+      "title": "Dec 23-Jan 4: Company Break",
+      "kind": "holiday"
+    },
+    {
+      "date": "2026-12-29",
+      "title": "Dec 23-Jan 4: Company Break",
+      "kind": "holiday"
+    },
+    {
+      "date": "2026-12-28",
+      "title": "Dec 23-Jan 4: Company Break",
       "kind": "holiday"
     },
     {
       "date": "2026-12-30",
-      "title": "Dec 30-Jan 4: Company Break",
+      "title": "Dec 23-Jan 4: Company Break",
       "kind": "holiday"
     },
     {
       "date": "2026-12-31",
-      "title": "Dec 30-Jan 4: Company Break",
+      "title": "Dec 23-Jan 4: Company Break",
       "kind": "holiday"
     },
     {
       "date": "2027-01-04",
-      "title": "Dec 30-Jan 4: Company Break",
+      "title": "Dec 23-Jan 4: Company Break",
       "kind": "holiday"
     },
     {
       "date": "2027-01-01",
-      "title": "Dec 30-Jan 4: Company Break",
+      "title": "Dec 23-Jan 4: Company Break",
       "kind": "holiday"
     },
     {
