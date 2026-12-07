@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T20:59:59.845Z",
+  "generatedAt": "2026-12-07T02:19:29.170Z",
   "cards": [
     {
       "date": "2027-01-12",
@@ -171,6 +171,12 @@
       "title": "Dec 11: Receive PK Website Revamp Groceries",
       "kind": "logistics",
       "person": "Regie"
+    },
+    {
+      "date": "2026-12-07",
+      "title": "Dec 7: TMP Products Return",
+      "kind": "logistics",
+      "person": "Lins"
     },
     {
       "date": "2026-12-11",
