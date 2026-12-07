@@ -1,6 +1,16 @@
 {
-  "generatedAt": "2026-12-07T02:19:29.170Z",
+  "generatedAt": "2026-12-07T11:50:33.492Z",
   "cards": [
+    {
+      "date": "2026-12-09",
+      "title": "Dec 9: CTG Presentation Rehearsal",
+      "kind": "meeting"
+    },
+    {
+      "date": "2026-12-10",
+      "title": "Dec 10: CTG Recap & 2027 Content Alignment",
+      "kind": "meeting"
+    },
     {
       "date": "2027-01-12",
       "title": "Jan 12: Services Presentation w/ Propel @ 3PM",
@@ -215,12 +225,12 @@
       "person": "Kyla"
     },
     {
-      "date": "2026-12-08",
-      "person": "Kyla"
-    },
-    {
       "date": "2026-12-07",
       "person": "Shen"
+    },
+    {
+      "date": "2026-12-08",
+      "person": "Kyla"
     },
     {
       "date": "2026-12-08",
