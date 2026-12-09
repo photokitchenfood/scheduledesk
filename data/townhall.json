@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09T07:19:01.881Z",
+  "generatedAt": "2026-12-09T22:37:29.878Z",
   "cards": [
     {
       "date": "2026-12-09",
@@ -35,15 +35,8 @@
     },
     {
       "date": "2026-12-17",
-      "title": "Dec 17-18: CTG Dec Subscription Shoot [TENTATIVE]",
-      "kind": "shoot",
-      "tentative": true
-    },
-    {
-      "date": "2026-12-18",
-      "title": "Dec 17-18: CTG Dec Subscription Shoot [TENTATIVE]",
-      "kind": "shoot",
-      "tentative": true
+      "title": "Dec 17: CTG Dec Subscription Photoshoot",
+      "kind": "shoot"
     },
     {
       "date": "2027-01-05",
