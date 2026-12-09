@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T22:46:44.438Z",
+  "generatedAt": "2026-12-09T07:19:01.881Z",
   "cards": [
     {
       "date": "2026-12-09",
@@ -55,11 +55,6 @@
       "title": "Jan 19: CDO Franks Shoot [TENTATIVE]",
       "kind": "shoot",
       "tentative": true
-    },
-    {
-      "date": "2026-12-08",
-      "title": "Dec 8: Immaculate Conception",
-      "kind": "holiday"
     },
     {
       "date": "2026-12-24",
@@ -177,6 +172,11 @@
       "kind": "holiday"
     },
     {
+      "date": "2027-12-08",
+      "title": "Dec 8: Immaculate Conception",
+      "kind": "holiday"
+    },
+    {
       "date": "2026-12-11",
       "title": "Dec 11: Receive PK Website Revamp Groceries",
       "kind": "logistics",
@@ -215,6 +215,12 @@
     {
       "date": "2026-12-18",
       "title": "Dec 18: CTG Invoice Delivery [TENTATIVE]",
+      "kind": "logistics",
+      "person": "Gilbert"
+    },
+    {
+      "date": "2026-12-18",
+      "title": "Dec 18: Client Gift Distribution (Batch 4)",
       "kind": "logistics",
       "person": "Gilbert"
     }
