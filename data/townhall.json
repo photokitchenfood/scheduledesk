@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09T22:37:29.878Z",
+  "generatedAt": "2026-12-10T10:57:12.530Z",
   "cards": [
     {
       "date": "2026-12-09",
@@ -8,8 +8,9 @@
     },
     {
       "date": "2026-12-10",
-      "title": "Dec 10: CTG Recap & 2027 Content Alignment",
-      "kind": "meeting"
+      "title": "Dec 10: CTG Recap & 2027 Content Alignment @ 11AM",
+      "kind": "meeting",
+      "time": "11:00"
     },
     {
       "date": "2027-01-12",
