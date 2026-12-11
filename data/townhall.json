@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-10T10:57:12.530Z",
+  "generatedAt": "2026-12-11T04:04:42.317Z",
   "cards": [
     {
       "date": "2026-12-09",
@@ -27,12 +27,6 @@
       "date": "2026-12-14",
       "title": "Dec 14: PK Website Revamp Videoshoot",
       "kind": "shoot"
-    },
-    {
-      "date": "2026-12-16",
-      "title": "Dec 16: TMP Dec Shoot [TENTATIVE]",
-      "kind": "shoot",
-      "tentative": true
     },
     {
       "date": "2026-12-17",
@@ -189,6 +183,36 @@
       "person": "Lins"
     },
     {
+      "date": "2026-12-22",
+      "title": "Cat Care",
+      "kind": "logistics",
+      "person": "Lins"
+    },
+    {
+      "date": "2026-12-23",
+      "title": "Cat Care",
+      "kind": "logistics",
+      "person": "Lins"
+    },
+    {
+      "date": "2026-12-24",
+      "title": "Cat Care",
+      "kind": "logistics",
+      "person": "Lins"
+    },
+    {
+      "date": "2026-12-27",
+      "title": "Cat Care",
+      "kind": "logistics",
+      "person": "Lins"
+    },
+    {
+      "date": "2026-12-28",
+      "title": "Cat Care",
+      "kind": "logistics",
+      "person": "Lins"
+    },
+    {
       "date": "2026-12-07",
       "title": "Dec 7: The Moment Group Payments Pickup",
       "kind": "logistics",
@@ -207,6 +231,12 @@
       "person": "Gilbert"
     },
     {
+      "date": "2026-12-16",
+      "title": "Dec 16: CDO Invoice Delivery [TENTATIVE]",
+      "kind": "logistics",
+      "person": "Gilbert"
+    },
+    {
       "date": "2026-12-18",
       "title": "Dec 18: CTG Invoice Delivery [TENTATIVE]",
       "kind": "logistics",
@@ -215,6 +245,12 @@
     {
       "date": "2026-12-18",
       "title": "Dec 18: Client Gift Distribution (Batch 4)",
+      "kind": "logistics",
+      "person": "Gilbert"
+    },
+    {
+      "date": "2026-12-11",
+      "title": "Dec 11: Website Revamp Videoshoot Set Design WITH Overhead Set-Up",
       "kind": "logistics",
       "person": "Gilbert"
     }
