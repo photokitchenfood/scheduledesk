@@ -1,17 +1,6 @@
 {
-  "generatedAt": "2026-12-11T04:04:42.317Z",
+  "generatedAt": "2026-12-11T21:09:31.524Z",
   "cards": [
-    {
-      "date": "2026-12-09",
-      "title": "Dec 9: CTG Presentation Rehearsal",
-      "kind": "meeting"
-    },
-    {
-      "date": "2026-12-10",
-      "title": "Dec 10: CTG Recap & 2027 Content Alignment @ 11AM",
-      "kind": "meeting",
-      "time": "11:00"
-    },
     {
       "date": "2027-01-12",
       "title": "Jan 12: Services Presentation w/ Propel @ 3PM",
@@ -41,6 +30,18 @@
     {
       "date": "2027-01-19",
       "title": "Jan 19: CDO Franks Shoot [TENTATIVE]",
+      "kind": "shoot",
+      "tentative": true
+    },
+    {
+      "date": "2027-01-15",
+      "title": "Jan 15: TMP Subscription Shoot [TENTATIVE]",
+      "kind": "shoot",
+      "tentative": true
+    },
+    {
+      "date": "2027-01-18",
+      "title": "Jan 18: TMP Subscription Shoot [TENTATIVE]",
       "kind": "shoot",
       "tentative": true
     },
@@ -165,24 +166,6 @@
       "kind": "holiday"
     },
     {
-      "date": "2026-12-11",
-      "title": "Dec 11: Receive PK Website Revamp Groceries",
-      "kind": "logistics",
-      "person": "Regie"
-    },
-    {
-      "date": "2026-12-07",
-      "title": "Dec 7: TMP Products Return",
-      "kind": "logistics",
-      "person": "Lins"
-    },
-    {
-      "date": "2026-12-11",
-      "title": "Dec 11: Stainless Gas Stove Table Pull-Out From Storage",
-      "kind": "logistics",
-      "person": "Lins"
-    },
-    {
       "date": "2026-12-22",
       "title": "Cat Care",
       "kind": "logistics",
@@ -213,20 +196,8 @@
       "person": "Lins"
     },
     {
-      "date": "2026-12-07",
-      "title": "Dec 7: The Moment Group Payments Pickup",
-      "kind": "logistics",
-      "person": "Gilbert"
-    },
-    {
-      "date": "2026-12-07",
-      "title": "Dec 7: Client Gift Distribution (Batch 2)",
-      "kind": "logistics",
-      "person": "Gilbert"
-    },
-    {
-      "date": "2026-12-09",
-      "title": "Dec 9: Client Gift Distribution (Batch 3)",
+      "date": "2026-12-16",
+      "title": "Dec 16: TMP Invoices Delivery",
       "kind": "logistics",
       "person": "Gilbert"
     },
@@ -238,7 +209,7 @@
     },
     {
       "date": "2026-12-18",
-      "title": "Dec 18: CTG Invoice Delivery [TENTATIVE]",
+      "title": "Dec 18: CTG Invoice Delivery",
       "kind": "logistics",
       "person": "Gilbert"
     },
@@ -247,43 +218,9 @@
       "title": "Dec 18: Client Gift Distribution (Batch 4)",
       "kind": "logistics",
       "person": "Gilbert"
-    },
-    {
-      "date": "2026-12-11",
-      "title": "Dec 11: Website Revamp Videoshoot Set Design WITH Overhead Set-Up",
-      "kind": "logistics",
-      "person": "Gilbert"
     }
   ],
   "leaves": [
-    {
-      "date": "2026-12-07",
-      "person": "Kyla"
-    },
-    {
-      "date": "2026-12-07",
-      "person": "Shen"
-    },
-    {
-      "date": "2026-12-08",
-      "person": "Kyla"
-    },
-    {
-      "date": "2026-12-08",
-      "person": "Shen"
-    },
-    {
-      "date": "2026-12-09",
-      "person": "Shen"
-    },
-    {
-      "date": "2026-12-10",
-      "person": "Shen"
-    },
-    {
-      "date": "2026-12-11",
-      "person": "Shen"
-    },
     {
       "date": "2026-12-18",
       "person": "Ysay"
@@ -351,6 +288,14 @@
     {
       "date": "2027-03-16",
       "person": "Andi"
+    },
+    {
+      "date": "2027-01-15",
+      "person": "Ikay"
+    },
+    {
+      "date": "2027-01-15",
+      "person": "Mye"
     },
     {
       "date": "2027-01-21",
