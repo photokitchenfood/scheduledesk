@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14T08:04:20.683Z",
+  "generatedAt": "2026-12-15T05:24:43.748Z",
   "cards": [
     {
       "date": "2027-01-12",
@@ -42,6 +42,18 @@
     {
       "date": "2027-01-18",
       "title": "Jan 18: TMP Subscription Shoot [TENTATIVE]",
+      "kind": "shoot",
+      "tentative": true
+    },
+    {
+      "date": "2027-01-28",
+      "title": "Jan 28-29: Lady's Choice Shoot [TENTATIVE]",
+      "kind": "shoot",
+      "tentative": true
+    },
+    {
+      "date": "2027-01-29",
+      "title": "Jan 28-29: Lady's Choice Shoot [TENTATIVE]",
       "kind": "shoot",
       "tentative": true
     },
@@ -172,6 +184,12 @@
       "person": "Lins"
     },
     {
+      "date": "2026-12-16",
+      "title": "Dec 16: Plantsa in 911",
+      "kind": "logistics",
+      "person": "Lins"
+    },
+    {
       "date": "2026-12-22",
       "title": "Cat Care",
       "kind": "logistics",
@@ -198,6 +216,12 @@
     {
       "date": "2026-12-28",
       "title": "Cat Care",
+      "kind": "logistics",
+      "person": "Lins"
+    },
+    {
+      "date": "2026-12-18",
+      "title": "Dec 18: Stainless Stove storage",
       "kind": "logistics",
       "person": "Lins"
     },
@@ -313,11 +337,19 @@
     },
     {
       "date": "2027-01-22",
+      "person": "KC"
+    },
+    {
+      "date": "2027-01-22",
       "person": "Lins"
     },
     {
       "date": "2027-01-22",
       "person": "Gilbert"
+    },
+    {
+      "date": "2027-01-25",
+      "person": "KC"
     },
     {
       "date": "2027-01-25",
