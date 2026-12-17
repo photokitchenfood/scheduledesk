@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T21:27:19.894Z",
+  "generatedAt": "2026-12-17T01:51:29.956Z",
   "cards": [
     {
       "date": "2027-01-12",
@@ -247,6 +247,12 @@
     {
       "date": "2026-12-18",
       "title": "Dec 18: Client Gift Distribution (Batch 4)",
+      "kind": "logistics",
+      "person": "Gilbert"
+    },
+    {
+      "date": "2026-12-18",
+      "title": "Dec 18: TMP Payments Pickup",
       "kind": "logistics",
       "person": "Gilbert"
     }
