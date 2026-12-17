@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T07:54:00.945Z",
+  "generatedAt": "2026-12-17T14:44:24.655Z",
   "cards": [
     {
       "date": "2027-01-12",
@@ -187,6 +187,12 @@
     {
       "date": "2026-12-18",
       "title": "Dec 18: Stainless Stove storage",
+      "kind": "logistics",
+      "person": "Lins"
+    },
+    {
+      "date": "2026-12-18",
+      "title": "DEC.18: GREASTRAP CLEANING",
       "kind": "logistics",
       "person": "Lins"
     },
