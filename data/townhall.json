@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T14:24:15.454Z",
+  "generatedAt": "2026-12-25T19:58:32.002Z",
   "cards": [
     {
       "date": "2027-01-12",
@@ -174,12 +174,6 @@
       "date": "2027-12-08",
       "title": "Dec 8: Immaculate Conception",
       "kind": "holiday"
-    },
-    {
-      "date": "2026-12-22",
-      "title": "Cat Care",
-      "kind": "logistics",
-      "person": "Lins"
     },
     {
       "date": "2026-12-23",
