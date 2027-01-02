@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T19:13:11.859Z",
+  "generatedAt": "2027-01-02T00:50:28.479Z",
   "cards": [
     {
       "date": "2027-01-12",
@@ -170,30 +170,6 @@
       "kind": "holiday"
     },
     {
-      "date": "2026-12-23",
-      "title": "Cat Care",
-      "kind": "logistics",
-      "person": "Lins"
-    },
-    {
-      "date": "2026-12-24",
-      "title": "Cat Care",
-      "kind": "logistics",
-      "person": "Lins"
-    },
-    {
-      "date": "2026-12-27",
-      "title": "Cat Care",
-      "kind": "logistics",
-      "person": "Lins"
-    },
-    {
-      "date": "2026-12-28",
-      "title": "Cat Care",
-      "kind": "logistics",
-      "person": "Lins"
-    },
-    {
       "date": "2027-01-06",
       "title": "Jan 6: Christmas Props Pack Away",
       "kind": "logistics",
@@ -213,50 +189,6 @@
     }
   ],
   "leaves": [
-    {
-      "date": "2026-12-21",
-      "person": "Andi"
-    },
-    {
-      "date": "2026-12-21",
-      "person": "Mye"
-    },
-    {
-      "date": "2026-12-21",
-      "person": "Ikay"
-    },
-    {
-      "date": "2026-12-22",
-      "person": "Mye"
-    },
-    {
-      "date": "2026-12-22",
-      "person": "Ikay"
-    },
-    {
-      "date": "2026-12-23",
-      "person": "Mye"
-    },
-    {
-      "date": "2026-12-23",
-      "person": "Ikay"
-    },
-    {
-      "date": "2026-12-28",
-      "person": "Mye"
-    },
-    {
-      "date": "2026-12-28",
-      "person": "Ikay"
-    },
-    {
-      "date": "2026-12-28",
-      "person": "KC"
-    },
-    {
-      "date": "2026-12-29",
-      "person": "KC"
-    },
     {
       "date": "2026-12-30",
       "person": "KC"
